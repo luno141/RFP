@@ -1,0 +1,13 @@
+[
+  {"name":"VPC Networking","keywords":["vpc","subnet","routing","nat","gateway","private network","vpn"]},
+  {"name":"Load Balancer","keywords":["load balancer","lb","ingress","l7","l4","traffic"]},
+  {"name":"Managed Kubernetes","keywords":["kubernetes","k8s","container","docker","helm","pods","cluster"]},
+  {"name":"Object Storage","keywords":["object storage","s3","blob","bucket","archive"]},
+  {"name":"Block Storage","keywords":["block storage","volume","ssd","iops"]},
+  {"name":"Managed PostgreSQL","keywords":["postgres","postgresql","relational database"]},
+  {"name":"IAM & SSO","keywords":["iam","sso","rbac","saml","oidc","okta","azure ad","entra"]},
+  {"name":"KMS Encryption","keywords":["kms","key management","encryption","hsm","rotate keys"]},
+  {"name":"WAF & DDoS Protection","keywords":["waf","ddos","bot","layer 7","layer7"]},
+  {"name":"Logging & Monitoring","keywords":["logging","monitoring","metrics","alerts","observability"]},
+  {"name":"Backup & DR","keywords":["backup","restore","disaster recovery","dr","rpo","rto","multi-region"]}
+]

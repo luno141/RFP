@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Retail Migration to Managed Kubernetes",
+    "problem": "Monolith deployment instability and slow releases",
+    "solution": "Containerization + Managed Kubernetes + CI/CD + observability",
+    "outcome": "Faster releases, improved uptime, lower ops load"
+  },
+  {
+    "title": "Secure Data Platform for Analytics",
+    "problem": "Need encrypted storage and compliant access controls",
+    "solution": "Object storage + KMS + IAM/SSO + audit logging",
+    "outcome": "Improved governance and access visibility"
+  }
+]
